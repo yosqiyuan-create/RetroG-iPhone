@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>レトロG iPhone</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="レトロG">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#26221f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bar">
+  <button id="back" class="nav" hidden aria-label="ゲーム機の選択へ戻る">‹ 戻る</button>
+  <div id="logo"><b>レトロG iPhone</b> <span>by Urushihara v1.0.0</span></div>
+  <button id="update" class="nav">更新</button>
+</header>
+<main id="main"></main>
+<input id="pickGame" type="file" multiple hidden>
+<input id="pickArt" type="file" accept="image/*" hidden>
+<div id="stage" hidden>
+  <div id="turn">
+    <div id="screen"></div>
+    <div id="pad" hidden></div>
+    <div id="cover" hidden></div>
+    <div id="menu" hidden></div>
+  </div>
+</div>
+<div id="sheet" hidden></div>
+<div id="error" hidden></div>
+<div id="toast" role="status"></div>
+<div id="safe"></div>
+<script src="fflate.js"></script>
+<script src="sound.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

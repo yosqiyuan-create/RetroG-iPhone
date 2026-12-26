@@ -1,0 +1,2 @@
+{"name":"レトロG iPhone","short_name":"レトロG","description":"昔のゲームをiPhoneの大きな画面で遊ぶエミュレータ","lang":"ja","id":"./","start_url":"./","scope":"./","display":"fullscreen","display_override":["fullscreen","standalone"],"orientation":"any","background_color":"#26221f","theme_color":"#26221f",
+"icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
